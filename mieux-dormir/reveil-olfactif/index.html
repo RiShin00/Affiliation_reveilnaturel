@@ -266,6 +266,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   .grid3,.grid4,.detail,.guides,.faq{margin-top:8px}
   footer{margin-top:24px}
 }
+
+/* Petit lien d'achat dans les tableaux comparatifs (retour Jolan 18/12) */
+.tlink{display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;text-decoration:none;padding:8px 2px;margin:-6px 0 -8px;white-space:nowrap}
+.tlink:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -316,9 +320,9 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
     <caption>Réveils olfactifs comparés</caption>
     <thead><tr><th scope="col">Modèle</th><th scope="col">Prix constaté</th><th scope="col">Réveil</th><th scope="col">Pour qui</th></tr></thead>
     <tbody>
-      <tr><td><span class="name">Maison Berger Night&amp;Day</span> <span class="for">Le choix actuel</span></td><td data-label="Prix">98,90&nbsp;€ (souvent ~39,99&nbsp;€ en vente privée), capsules 8,90&nbsp;€</td><td data-label="Réveil">Parfum → musique → lumière, programmé</td><td data-label="Pour qui">Ceux qui veulent le vrai réveil olfactif, avec recharges encore vendues</td></tr>
-      <tr><td><span class="name">Lexibook by Sensorwake CS100</span></td><td data-label="Prix">~34 à 48&nbsp;€</td><td data-label="Réveil">Parfum + lumière + radio FM, programmé</td><td data-label="Pour qui">Petit budget, chambre d'ado ou d'enfant</td></tr>
-      <tr><td><span class="name">Sensorwake (original)</span></td><td data-label="Prix">~70 à 100&nbsp;€</td><td data-label="Réveil">Parfum + lumière + mélodie, programmé</td><td data-label="Pour qui">Nostalgiques, si les capsules suivent</td></tr>
+      <tr><td><span class="name">Maison Berger Night&amp;Day</span> <span class="for">Le choix actuel</span></td><td data-label="Prix"><span>98,90&nbsp;€ (souvent ~39,99&nbsp;€ en vente privée), capsules 8,90&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Maison Berger Night&Day">Voir le prix&nbsp;›</a></span></td><td data-label="Réveil">Parfum → musique → lumière, programmé</td><td data-label="Pour qui">Ceux qui veulent le vrai réveil olfactif, avec recharges encore vendues</td></tr>
+      <tr><td><span class="name">Lexibook by Sensorwake CS100</span></td><td data-label="Prix"><span>~34 à 48&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Lexibook by Sensorwake CS100">Voir le prix&nbsp;›</a></span></td><td data-label="Réveil">Parfum + lumière + radio FM, programmé</td><td data-label="Pour qui">Petit budget, chambre d'ado ou d'enfant</td></tr>
+      <tr><td><span class="name">Sensorwake (original)</span></td><td data-label="Prix"><span>~70 à 100&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Sensorwake (original)">Voir le prix&nbsp;›</a></span></td><td data-label="Réveil">Parfum + lumière + mélodie, programmé</td><td data-label="Pour qui">Nostalgiques, si les capsules suivent</td></tr>
       <tr><td><span class="name">Réveils diffuseurs d'huiles essentielles</span></td><td data-label="Prix">~40 à 90&nbsp;$ chez les marchands US</td><td data-label="Réveil">Diffusion d'ambiance, pas programmée pour réveiller</td><td data-label="Pour qui">Ambiance parfumée le soir, pas un réveil olfactif</td></tr>
     </tbody></table></div>
   <p class="note">Sources : boutique officielle Maison Berger Paris et revendeurs.</p>

@@ -266,6 +266,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   .grid3,.grid4,.detail,.guides,.faq{margin-top:8px}
   footer{margin-top:24px}
 }
+
+/* Petit lien d'achat dans les tableaux comparatifs (retour Jolan 18/12) */
+.tlink{display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;text-decoration:none;padding:8px 2px;margin:-6px 0 -8px;white-space:nowrap}
+.tlink:hover{text-decoration:underline}
 </style>
 </head>
 <body class="has-sticky">
@@ -316,10 +320,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       <caption>Comparatif des simulateurs d'aube</caption>
       <thead><tr><th scope="col">Modèle</th><th scope="col">Prix</th><th scope="col">Durée d'aube</th><th scope="col">Lumière</th><th scope="col">Sons / radio</th><th scope="col">Pour qui</th></tr></thead>
       <tbody>
-        <tr data-profiles="complet gros-dormeur"><td><span class="name">Philips SmartSleep HF3651/01</span><br><span class="for">Le plus complet</span></td><td data-label="Prix">219,99&nbsp;€</td><td data-label="Aube">30 min</td><td data-label="Lumière">Jusqu'à 315 lux, 25 niveaux</td><td data-label="Sons">8 sons + radio FM</td><td data-label="Pour qui">Ceux qui veulent tout : aube, crépuscule, respiration guidée</td></tr>
-        <tr data-profiles="gros-dormeur complet"><td><span class="name">Lumie Bodyclock Glow 150</span><br><span class="for">Simple et durable</span></td><td data-label="Prix">139&nbsp;€</td><td data-label="Aube">20, 30 ou 45 min</td><td data-label="Lumière">Intensité réglable, veilleuse</td><td data-label="Sons">10 sons, pas de radio</td><td data-label="Pour qui">Gros dormeurs (aube de 45 min), garantie 3 ans</td></tr>
-        <tr data-profiles="budget couple"><td><span class="name">Beurer WL 50</span><br><span class="for">Meilleur rapport équipement-prix</span></td><td data-label="Prix">75,99&nbsp;€</td><td data-label="Aube">10, 20 ou 30 min</td><td data-label="Lumière">Simulation aube + crépuscule</td><td data-label="Sons">Radio FM + Bluetooth</td><td data-label="Pour qui">Couples (2 alarmes) et budgets serrés</td></tr>
-        <tr data-profiles="budget"><td><span class="name">Lumie Sunrise Alarm</span><br><span class="for">Moins de 60&nbsp;€</span></td><td data-label="Prix">59,95&nbsp;€</td><td data-label="Aube">30 min</td><td data-label="Lumière">Aube progressive, éclairage de chevet</td><td data-label="Sons">Bip d'alarme en option</td><td data-label="Pour qui">Premier simulateur d'aube, chambre d'ado</td></tr>
+        <tr data-profiles="complet gros-dormeur"><td><span class="name">Philips SmartSleep HF3651/01</span><br><span class="for">Le plus complet</span></td><td data-label="Prix"><span>219,99&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Philips SmartSleep HF3651/01">Voir le prix&nbsp;›</a></span></td><td data-label="Aube">30 min</td><td data-label="Lumière">Jusqu'à 315 lux, 25 niveaux</td><td data-label="Sons">8 sons + radio FM</td><td data-label="Pour qui">Ceux qui veulent tout : aube, crépuscule, respiration guidée</td></tr>
+        <tr data-profiles="gros-dormeur complet"><td><span class="name">Lumie Bodyclock Glow 150</span><br><span class="for">Simple et durable</span></td><td data-label="Prix"><span>139&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Lumie Bodyclock Glow 150">Voir le prix&nbsp;›</a></span></td><td data-label="Aube">20, 30 ou 45 min</td><td data-label="Lumière">Intensité réglable, veilleuse</td><td data-label="Sons">10 sons, pas de radio</td><td data-label="Pour qui">Gros dormeurs (aube de 45 min), garantie 3 ans</td></tr>
+        <tr data-profiles="budget couple"><td><span class="name">Beurer WL 50</span><br><span class="for">Meilleur rapport équipement-prix</span></td><td data-label="Prix"><span>75,99&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Beurer WL 50">Voir le prix&nbsp;›</a></span></td><td data-label="Aube">10, 20 ou 30 min</td><td data-label="Lumière">Simulation aube + crépuscule</td><td data-label="Sons">Radio FM + Bluetooth</td><td data-label="Pour qui">Couples (2 alarmes) et budgets serrés</td></tr>
+        <tr data-profiles="budget"><td><span class="name">Lumie Sunrise Alarm</span><br><span class="for">Moins de 60&nbsp;€</span></td><td data-label="Prix"><span>59,95&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Lumie Sunrise Alarm">Voir le prix&nbsp;›</a></span></td><td data-label="Aube">30 min</td><td data-label="Lumière">Aube progressive, éclairage de chevet</td><td data-label="Sons">Bip d'alarme en option</td><td data-label="Pour qui">Premier simulateur d'aube, chambre d'ado</td></tr>
       </tbody>
     </table>
   </div>

@@ -266,6 +266,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   .grid3,.grid4,.detail,.guides,.faq{margin-top:8px}
   footer{margin-top:24px}
 }
+
+/* Petit lien d'achat dans les tableaux comparatifs (retour Jolan 18/12) */
+.tlink{display:inline-block;color:var(--accent);font-weight:700;font-size:.85rem;text-decoration:none;padding:8px 2px;margin:-6px 0 -8px;white-space:nowrap}
+.tlink:hover{text-decoration:underline}
 </style>
 </head>
 <body class="has-sticky">
@@ -304,7 +308,7 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
     <caption>Philips HF3651/01 contre Lumie Bodyclock Glow 150</caption>
     <thead><tr><th scope="col">Critère</th><th scope="col">Philips HF3651/01</th><th scope="col">Lumie Glow 150</th></tr></thead>
     <tbody>
-      <tr><td><span class="name">Prix</span></td><td data-label="Philips">219,99&nbsp;€</td><td data-label="Lumie">139&nbsp;€</td></tr>
+      <tr><td><span class="name">Prix</span></td><td data-label="Philips"><span>219,99&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Philips SmartSleep HF3651/01">Voir le prix&nbsp;›</a></span></td><td data-label="Lumie"><span>139&nbsp;€<br><a class="tlink buy" href="#" rel="sponsored nofollow" data-product="Lumie Bodyclock Glow 150">Voir le prix&nbsp;›</a></span></td></tr>
       <tr><td><span class="name">Durée d'aube</span></td><td data-label="Philips">30 min</td><td data-label="Lumie">20, 30 ou 45 min</td></tr>
       <tr><td><span class="name">Lumière</span></td><td data-label="Philips">Jusqu'à 315 lux, 25 niveaux</td><td data-label="Lumie">Intensité réglable, veilleuse</td></tr>
       <tr><td><span class="name">Crépuscule</span></td><td data-label="Philips">Oui + respiration RelaxBreathe</td><td data-label="Lumie">Oui</td></tr>
