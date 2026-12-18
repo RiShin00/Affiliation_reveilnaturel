@@ -1,11 +1,11 @@
 # Réveil Naturel
 
-> Comparateur de réveil naturel, pour des matins plus doux. Site français d'aide au choix : simulateurs d'aube, lampes de luminothérapie, réveils sans téléphone et conseils pour mieux dormir. Prix datés et sourcés, méthode transparente, aucun produit présenté comme testé sans l'être, aucune promesse médicale.
+> Comparateur de réveil naturel, pour des matins plus doux. Site français d'aide au choix : simulateurs d'aube, lampes de luminothérapie, réveils sans téléphone et conseils pour mieux dormir. Écrit par Mathieu, à la première personne. Méthode transparente : comparaison sur critères et fiches techniques fabricants, aucun produit présenté comme testé sans l'être, aucune promesse médicale.
 
 ## Pages clés
 
 - [Accueil](https://reveilnaturel.com/) : verdict direct et top 3 des simulateurs d'aube, accès aux 4 thèmes.
-- [Meilleur simulateur d'aube : comparatif complet](https://reveilnaturel.com/simulateur-aube/) : Philips SmartSleep HF3651/01 (219,99 €), Lumie Bodyclock Glow 150 (139 €), Beurer WL 50 (75,99 €), Lumie Sunrise Alarm (59,95 €), prix indicatifs relevés en décembre 2026, verdict par profil.
+- [Meilleur simulateur d'aube : comparatif complet](https://reveilnaturel.com/simulateur-aube/) : Philips SmartSleep HF3651/01 (219,99 €), Lumie Bodyclock Glow 150 (139 €), Beurer WL 50 (75,99 €), Lumie Sunrise Alarm (59,95 €), verdict par profil.
 - [Simulateur d'aube pas cher](https://reveilnaturel.com/simulateur-aube/pas-cher/) : les bons compromis à moins de 80 €.
 - [Philips ou Lumie](https://reveilnaturel.com/simulateur-aube/philips-vs-lumie/) : HF3651 contre Bodyclock Glow 150, point par point.
 - [Simulateur d'aube pour adolescent](https://reveilnaturel.com/simulateur-aube/adolescent/) : simplicité, budget, téléphone hors de la chambre.
@@ -17,8 +17,8 @@
 - [Masque de sommeil](https://reveilnaturel.com/mieux-dormir/masque-de-sommeil/) : occultation réelle, coques 3D, critères de choix.
 - [Réveil olfactif](https://reveilnaturel.com/mieux-dormir/reveil-olfactif/) : Sensorwake, capsules de 30 réveils, limites honnêtes.
 - [Tous les guides](https://reveilnaturel.com/guides/) : index des articles et FAQ.
-- [À propos et méthode](https://reveilnaturel.com/a-propos/) : sélection sur critères publics, transparence affiliation.
+- [À propos et méthode](https://reveilnaturel.com/a-propos/) : qui est Mathieu, sa méthode de sélection sur critères publics, transparence affiliation.
 
 ## Méthode
 
-Sélection selon des critères publics (intensité lumineuse, durée d'aube réglable, sons, fonctions, prix), caractéristiques des fiches fabricants, prix datés. Liens d'affiliation signalés en pied de page.
+Je sélectionne selon des critères publics (intensité lumineuse, durée d'aube réglable, sons, fonctions, prix) et les caractéristiques des fiches fabricants. Jamais de faux test. Liens d'affiliation signalés en pied de page.
