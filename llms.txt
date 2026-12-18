@@ -4,7 +4,7 @@
 
 ## Pages clés
 
-- [Accueil et comparatif des simulateurs d'aube](https://reveilnaturel.fr/) : verdict direct, tableau comparatif filtrable par profil (Philips SmartSleep HF3651/01, Lumie Bodyclock Glow 150, Beurer WL 50, Lumie Sunrise Alarm), prix indicatifs relevés en décembre 2026, FAQ.
+- [Accueil et comparatif des simulateurs d'aube](https://reveilnaturel.com/) : verdict direct, tableau comparatif filtrable par profil (Philips SmartSleep HF3651/01, Lumie Bodyclock Glow 150, Beurer WL 50, Lumie Sunrise Alarm), prix indicatifs relevés en décembre 2026, FAQ.
 
 ## Thèmes couverts
 
