@@ -4,9 +4,10 @@ Comparateur de réveil naturel, pour des matins plus doux.
 
 Site d'affiliation français : simulateurs d'aube, luminothérapie, réveil sans téléphone, mieux dormir.
 
-- Domaine visé : reveilnaturel.fr
-- Hébergement prévu : Cloudflare Pages (gratuit), déploiement depuis ce dépôt
-- `index.html` : page actuelle (accueil + comparatif)
+- Domaine : https://reveilnaturel.com
+- Hébergement : Cloudflare (gratuit), déploiement automatique depuis ce dépôt (branche `main`)
+- 15 pages statiques : accueil, 4 piliers, comparatifs et guides (voir `sitemap.xml`)
+- `assets/` : images compressées du site
 - `sitemap.xml`, `robots.txt`, `llms.txt` : indexation Google et robots IA
 
-Prochaines étapes : découpage en vraies pages par rubrique, articles, liens d'affiliation Amazon Partenaires / Awin.
+Prochaines étapes : liens d'affiliation réels (Amazon Partenaires / Awin), nouveaux articles, vidéos TikTok/Insta.
