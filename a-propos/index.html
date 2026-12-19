@@ -301,7 +301,7 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   <h2>Qui je suis</h2>
   <p>Je m'appelle Mathieu. Je suis passionné par le sommeil et les routines du matin, et je compare les produits sur des critères concrets : fiches techniques des fabricants, durée d'aube, niveaux de lumière, garantie et prix. Je ne prétends pas avoir testé un produit quand ce n'est pas le cas : je dis ce que je compare, et sur quoi je m'appuie.</p>
   <h2 id="affiliation">Mon modèle, en toute transparence</h2>
-  <p>Le site est financé par l'affiliation. Quand vous achetez via un lien « Voir le prix », le marchand me reverse une commission (en général 3 à 5&nbsp;% du prix), sans surcoût pour vous. Les liens affiliés sont balisés <code>rel="sponsored nofollow"</code>, comme l'exige Google, et la mention légale figure en pied de chaque page.</p>
+  <p>Le site a vocation à être financé par l'affiliation. Quand elle sera active, un achat via un lien « Voir le prix » pourra me rapporter une commission (en général 3 à 5&nbsp;% du prix), sans surcoût pour vous. Les liens affiliés sont balisés <code>rel="sponsored nofollow"</code>, comme l'exige Google, et la mention légale figure en pied de chaque page.</p>
   <h2>Ma méthode de sélection</h2>
   <ul class="method">
     <li><strong>Critères publics d'abord :</strong> durée d'aube réglable, niveaux de lumière, crépuscule, écran nocturne, garantie et prix.</li>
@@ -340,7 +340,7 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       </ul>
     </nav>
   </div>
-  <p class="wrap fineprint">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Certains liens de cette page sont des liens d'affiliation : un achat via ces liens peut me rapporter une petite commission, sans surcoût pour vous. Je compare les fiches techniques et les critères qui comptent vraiment.</p>
+  <p class="wrap fineprint">Certains liens de cette page mènent vers des marchands. Quand l'affiliation sera active, un achat via ces liens pourra me rapporter une petite commission, sans surcoût pour vous. Je compare les fiches techniques et les critères qui comptent vraiment.</p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -387,10 +387,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   window.addEventListener('resize',update);
   update();
 })();
-// Liens d'achat placeholder : message honnête tant que l'affiliation n'est pas branchée
+// Liens d'achat : Amazon sans affiliation en attendant l'inscription Partenaires ; toast uniquement si un placeholder subsiste
 (function(){
   var toast=document.getElementById('toast'),timer;
-  document.querySelectorAll('a.buy').forEach(function(a){
+  document.querySelectorAll('a.buy[href="#"]').forEach(function(a){
     a.addEventListener('click',function(e){
       e.preventDefault();
       toast.textContent='Lien affilié « '+a.getAttribute('data-product')+' » à brancher lors de l\u2019inscription Amazon Partenaires / Awin.';
