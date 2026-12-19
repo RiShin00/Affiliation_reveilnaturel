@@ -260,6 +260,13 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   .grid3,.grid4,.detail,.guides,.faq{margin-top:8px}
   footer{margin-top:24px}
 }
+
+/* Texte justifié pleine largeur mobile (demande Jolan 19/12/2026) */
+@media(max-width:760px){
+  .hero .lead,.pagehead .lead,.sub,.verdict p,.faq p,.article p,.article li,.defbox p,.note p,.legal p,.legal li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+  .hero h1{width:100%;max-width:none;font-size:clamp(2.15rem,11.5vw,3.1rem);text-wrap:balance}
+  .card p,.card li,.guide p,.nextsteps p,.quickfacts p,table p,table li,footer p,footer li,.btn,.pill,.hero-points span{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+}
 </style>
 </head>
 <body class="has-sticky">
