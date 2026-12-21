@@ -180,6 +180,8 @@ footer h3{color:var(--ink);font-size:1.15rem;margin-bottom:12px}
 .hero-verdict .hv-price{font-family:"Newsreader",serif;font-size:1.15rem;font-weight:600;line-height:1.1}
 .hero-verdict .hv-price small{font-family:"Public Sans",sans-serif;font-size:.72rem;color:var(--ink2)}
 .hero-verdict .btn{flex:none;padding:9px 13px}
+.hv-meta{display:none}
+.hero-info{display:none}
 @media(max-width:420px){.hero-verdict{gap:9px;padding:9px}.hero-verdict img{width:52px;height:52px}.hero-verdict .btn{padding:8px 10px;font-size:.85rem}.cta .btn{flex:1 1 auto}}
 @media(max-width:760px){.bar{padding:8px 0 6px} nav.main a{padding:6px 9px}}
 .proscons{gap:10px;font-size:.88rem}
@@ -197,20 +199,30 @@ footer h3{color:var(--ink);font-size:1.15rem;margin-bottom:12px}
   .hero-verdict{margin-bottom:0}
   .hero-img{border-radius:16px}
 }
-/* Hero desktop : titre sur toute la largeur, puis texte à gauche et image
-   à droite dans son format panoramique d'origine (aucun recadrage vertical) */
+/* Hero desktop : colonne centrée lisible, pas pleine largeur, sans image
+   (décision Jolan 21/12/2026). Lignes resserrées, titre sur une ligne,
+   carte choix n°1 agrandie avec score et caractéristiques, bandeau info.
+   Mobile et tablette inchangés. */
 @media(min-width:1020px){
-  .hero{padding:26px 0 32px;background:linear-gradient(180deg,#fff9f2 0%,#ffeedd 40%,#ffd9b0 74%,#ffbe82 92%,var(--bg) 100%)}
-  .hero .wrap{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);column-gap:36px;row-gap:0;align-items:start}
-  .hero .wrap>div:first-child{display:contents}
-  .hero .pill{grid-column:1/-1;justify-self:start}
-  .hero h1{grid-column:1/-1;font-size:clamp(2.6rem,4.2vw,3.4rem);max-width:32ch;text-wrap:balance;margin-top:12px}
-  .hero .lead{grid-column:1;font-size:1rem;max-width:52ch;margin-top:18px}
-  .hero .cta{grid-column:1;margin:16px 0 0}
-  .hero .cta .btn{padding:10px 15px}
-  .hero-points{grid-column:1;margin:10px 0 14px}
-  .hero-verdict{grid-column:1;margin-bottom:0}
-  .hero-img{grid-column:2;grid-row:3/7;align-self:start;margin-top:18px;border-radius:20px;outline:1px solid rgba(194,78,18,.25);outline-offset:-1px}
+  .hero{padding:34px 0 36px;background:linear-gradient(180deg,#fff9f2 0%,#ffeedd 40%,#ffd9b0 74%,#ffbe82 92%,var(--bg) 100%)}
+  .hero .wrap{max-width:1120px;margin:0 auto;text-align:center}
+  .hero .wrap>div:first-child{display:flex;flex-direction:column;align-items:center;min-width:0}
+  .hero h1{font-size:clamp(2.6rem,3.4vw,3.5rem);max-width:none;white-space:nowrap;margin-top:12px;line-height:1.06}
+  .hero .lead{font-size:1.13rem;line-height:1.5;max-width:64ch;margin-top:12px}
+  .hero .meta{margin-top:8px!important}
+  .hero .cta{justify-content:center;margin:16px 0 0;gap:10px}
+  .hero .cta .btn{padding:13px 24px;font-size:1rem}
+  .hero-points{justify-content:center;margin:11px 0 0;font-size:.9rem;gap:6px 22px}
+  .hero-verdict{width:min(880px,100%);margin:18px auto 0;padding:20px 24px;gap:18px;text-align:left;border-radius:18px}
+  .hero-verdict img{width:96px;height:96px;border-radius:14px}
+  .hero-verdict .hv-tag{font-size:.78rem}
+  .hero-verdict .hv-name{font-size:1.28rem;margin-top:2px}
+  .hv-meta{display:block;font-size:.95rem;color:var(--ink2);margin-top:4px}
+  .hero-verdict .hv-price{font-size:1.7rem;margin-top:4px}
+  .hero-verdict .btn{padding:14px 24px;font-size:1rem}
+  .hero-info{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 34px;margin-top:16px;font-size:.95rem;color:#5c3d28}
+  .hero-info b{color:var(--ink)}
+  .hero-img{display:none}
 }
 
 /* --- pages articles (découpe 18/12/2026) --- */
@@ -389,10 +401,12 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
           <div class="hv-txt">
             <div class="hv-tag">Mon choix n°1 · Le plus complet</div>
             <div class="hv-name">Philips SmartSleep HF3651/01</div>
+            <div class="hv-meta">80/100 · 315 lux · 25 niveaux de lumière · 8 sons · radio FM · 2 alarmes</div>
             <div class="hv-price">219,99&nbsp;€</div>
           </div>
           <a class="btn primary buy" href="https://www.amazon.fr/s?k=Philips+SmartSleep+HF3651%2F01" target="_blank" rel="sponsored nofollow noopener" data-product="Philips SmartSleep HF3651/01">Voir le prix</a>
         </div>
+        <div class="hero-info"><span><b>4</b> simulateurs notés sur 100</span><span><b>59,95 € à 219,99 €</b> selon le modèle</span><span>Scores calculés sur <b>fiches fabricants</b></span><span><b>0</b> faux avis</span></div>
       </div>
       <figure class="hero-img" style="margin:0">
         <img src="/assets/reveil-naturel-lever-soleil.svg" alt="Une personne se réveille en douceur dans son lit face à un lever de soleil, dégradé bleu nuit vers orange, lampe simulateur d'aube allumée sur la table de nuit" width="1600" height="760" decoding="async" fetchpriority="high">
