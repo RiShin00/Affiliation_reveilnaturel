@@ -308,6 +308,10 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
         .pagehead .lead { font-size: 1.05rem; line-height: 1.55; margin-top: 10px; }
       }
       .verdict p { line-height: 1.65; }
+    
+      /* En-tête page : dégradé landing, sans phrase ni auteur ni barre (21/12/2026) */
+      .pagehead{background:linear-gradient(180deg,#fff9f2 0%,#ffeedd 38%,#ffd9b0 72%,#ffbe82 92%,var(--bg) 100%);border-bottom:none;padding:14px 0 22px}
+      .pagehead .lead,.pagehead .meta{display:none}
     </style>
 </head>
 <body>
