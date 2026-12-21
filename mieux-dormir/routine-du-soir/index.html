@@ -268,7 +268,18 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
   .hero h1{width:100%;max-width:none;font-size:clamp(2.15rem,11.5vw,3.1rem);text-wrap:balance}
   .card p,.card li,.guide p,.nextsteps p,.quickfacts p,table p,table li,footer p,footer li,.btn,.pill,.hero-points span{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 }
-</style>
+
+      /* Colonne centrée desktop + texte justifié (décision Jolan 21/12/2026) */
+      @media (min-width: 1020px) {
+        main .wrap, footer .wrap { max-width: 944px; margin-left: auto; margin-right: auto; }
+        .article { max-width: 880px; margin-left: auto; margin-right: auto; }
+        main p, main li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+        main .card p, main .card li, main table p, main table li, main .qf,
+        main .hero-verdict p, main .score-card p, main .score-card li,
+        main .btn, main .pill, main .hero-points span, main .hero-info span { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+        .hero { padding-top: 16px; }
+      }
+    </style>
 </head>
 <body>
 <header>
