@@ -294,6 +294,16 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
         main p, main li, main h2, main h3, .verdict p, .defbox p, .article p, .article li, .faq p, .note p, .sub { max-width: none; }
         .hero .lead { max-width: 880px; }
       }
+    
+      /* En-tête de page épuré : fond blanc, titre remonté une ligne desktop (21/12/2026) */
+      .pagehead { background: var(--bg); padding: 14px 0 18px; border-bottom: 1px solid var(--line); }
+      .pagehead .crumbs { margin-bottom: 6px; }
+      @media (min-width: 1020px) {
+        .pagehead { padding: 12px 0 20px; }
+        .pagehead h1 { white-space: nowrap; font-size: clamp(1.7rem, 2.2vw, 2.05rem); margin-top: 4px; }
+        .pagehead .lead { font-size: 1.05rem; line-height: 1.55; margin-top: 10px; }
+      }
+      .verdict p { line-height: 1.65; }
     </style>
 </head>
 <body>
@@ -318,7 +328,6 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
 <main>
 <div class="pagehead"><div class="wrap">
 <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/mieux-dormir/">Mieux dormir</a> › Masque de sommeil</nav>
-<p class="kicker" style="color:#b5470e;margin-top:10px">Guide d'achat · Décembre 2026</p>
 <h1>Meilleur masque de sommeil : les critères qui comptent</h1>
 <p class="lead">Occultation réelle, zéro pression sur les yeux, sangle qui ne serre pas : comment choisir sans se tromper, pour quelques euros bien dépensés.</p>
 <p class="meta">Par Mathieu · Mis à jour le <time datetime="2026-12-18">18 décembre 2026</time></p>

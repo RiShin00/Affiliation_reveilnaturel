@@ -298,6 +298,16 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
         main p, main li, main h2, main h3, .verdict p, .defbox p, .article p, .article li, .faq p, .note p, .sub { max-width: none; }
         .hero .lead { max-width: 880px; }
       }
+    
+      /* En-tête de page épuré : fond blanc, titre remonté une ligne desktop (21/12/2026) */
+      .pagehead { background: var(--bg); padding: 14px 0 18px; border-bottom: 1px solid var(--line); }
+      .pagehead .crumbs { margin-bottom: 6px; }
+      @media (min-width: 1020px) {
+        .pagehead { padding: 12px 0 20px; }
+        .pagehead h1 { white-space: nowrap; font-size: clamp(1.7rem, 2.2vw, 2.05rem); margin-top: 4px; }
+        .pagehead .lead { font-size: 1.05rem; line-height: 1.55; margin-top: 10px; }
+      }
+      .verdict p { line-height: 1.65; }
     </style>
 </head>
 <body class="has-sticky">
@@ -322,14 +332,13 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
 <main>
 <div class="pagehead"><div class="wrap">
 <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › Réveil sans téléphone</nav>
-<p class="kicker" style="color:#b5470e;margin-top:10px">Comparatif · Décembre 2026</p>
 <h1>Réveil sans téléphone : les meilleurs modèles</h1>
 <p class="lead">Sortir le smartphone de la chambre, pour de bon : réveils silencieux, Lexon Flip, simulateurs d'aube — dès 21 €.</p>
 <p class="meta">Par Mathieu · Mis à jour le <time datetime="2026-12-18">18 décembre 2026</time></p>
 </div></div>
 <section style="padding-top:18px"><div class="wrap article">
   <div class="verdict" style="margin-top:0"><h3>Le verdict en 20 secondes</h3>
-  <p><strong>L'icône détox :</strong> le <strong>Lexon Flip Classic (39,90&nbsp;€)</strong> — on le retourne pour activer ou couper l'alarme, l'écran s'éteint au toucher. <strong>Zéro lumière, zéro bruit :</strong> le <strong>Braun Classic BC02 (21 à 35&nbsp;€)</strong>, analogique à trotteuse silencieuse. <strong>Le réveil par la lumière :</strong> un <a href="/simulateur-aube/">simulateur d'aube dès 59,95&nbsp;€</a>, qui remplace aussi l'alarme agressive.</p></div>
+  <p><strong>L'icône détox :</strong> le <strong>Lexon Flip Classic (39,90&nbsp;€)</strong> — on le retourne pour activer ou couper l'alarme, l'écran s'éteint au toucher.<br><strong>Zéro lumière, zéro bruit :</strong> le <strong>Braun Classic BC02 (21 à 35&nbsp;€)</strong>, analogique à trotteuse silencieuse.<br><strong>Le réveil par la lumière :</strong> un <a href="/simulateur-aube/">simulateur d'aube dès 59,95&nbsp;€</a>, qui remplace aussi l'alarme agressive.</p></div>
 
   <div class="tablewrap"><table>
     <caption>Réveils sans téléphone</caption>
