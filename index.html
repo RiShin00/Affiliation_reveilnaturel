@@ -1100,6 +1100,7 @@
         padding: 9px 13px;
       }
       .author-quote { font-style: italic; }
+      .author-name { font-style: normal; font-weight: 800; }
       .hv-meta {
         display: none;
       }
@@ -1947,7 +1948,14 @@
         main .card p, main .card li, main table p, main table li, main .qf,
         main .hero-verdict p, main .score-card p, main .score-card li,
         main .btn, main .pill, main .hero-points span, main .hero-info span { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
-        .hero { padding-top: 16px; }
+        .hero { padding-top: 8px; padding-bottom: 28px; }
+        .hero h1 { margin-top: 2px; }
+        .hero .lead { font-size: 1.05rem; margin-top: 10px; }
+        .hero .meta { margin-top: 6px !important; }
+        .hero .cta { margin-top: 14px; }
+        .hero-points { margin-top: 9px; }
+        .hero-verdict { margin-top: 14px; padding: 16px 20px; }
+        .hero-info { margin-top: 12px; }
       }
 
       @media (min-width: 1020px) {
@@ -2002,7 +2010,7 @@
               choix réfléchis.
             </p>
             <p class="lead author-quote">
-              Mathieu l'auteur "J'ai toujours été fasciné par la science et les
+              <strong class="author-name">Mathieu l'auteur</strong> "J'ai toujours été fasciné par la science et les
               mécanismes biologique. Pendant longtemps, j'ai moi aussi galéré
               avec mes réveils matinaux, fatigué de me réveiller brutalement. Je
               me suis donc plongé dans la science du sommeil et les rythmes
