@@ -1964,6 +1964,15 @@
         main section .sub { width: 100%; max-width: none; text-align: justify; }
         main section .sub a { display: block; margin-top: 6px; text-align: center; white-space: nowrap; }
       }
+    
+      /* Photos produits tableaux + en-tête de page centré desktop (21/12/2026) */
+      table .timg { width: 132px; height: 132px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 8px; }
+      @media (max-width: 760px) { table .timg { width: 104px; height: 104px; } }
+      @media (min-width: 1020px) {
+        .pagehead .wrap { text-align: center; }
+        .pagehead h1, .pagehead .lead, .pagehead .meta, .pagehead .kicker, .pagehead .crumbs { margin-left: auto; margin-right: auto; text-align: center; }
+        .pagehead .lead { max-width: 880px; }
+      }
     </style>
   </head>
   <body>

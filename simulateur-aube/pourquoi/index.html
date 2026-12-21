@@ -279,6 +279,15 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
         main .btn, main .pill, main .hero-points span, main .hero-info span { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
         .hero { padding-top: 16px; }
       }
+    
+      /* Photos produits tableaux + en-tête de page centré desktop (21/12/2026) */
+      table .timg { width: 132px; height: 132px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 8px; }
+      @media (max-width: 760px) { table .timg { width: 104px; height: 104px; } }
+      @media (min-width: 1020px) {
+        .pagehead .wrap { text-align: center; }
+        .pagehead h1, .pagehead .lead, .pagehead .meta, .pagehead .kicker, .pagehead .crumbs { margin-left: auto; margin-right: auto; text-align: center; }
+        .pagehead .lead { max-width: 880px; }
+      }
     </style>
 </head>
 <body class="has-sticky">
