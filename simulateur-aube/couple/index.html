@@ -335,6 +335,13 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       .pagehead{padding-bottom:0}
       .pagehead h1{margin-bottom:6px}
       main>section:first-of-type{padding-top:0}
+    
+      /* Finitions 21/12/2026 : gap titre nul, images cartes homogènes, CTA sans superposition */
+      .pagehead{padding-bottom:0}
+      .pagehead h1{margin-bottom:2px}
+      main section:first-of-type{padding-top:2px}
+      .score-card img,.vcard img{object-fit:cover}
+      @media(max-width:1650px){.sticky-cta,.cta-bar{max-width:340px}}
     </style>
 </head>
 <body class="has-sticky">
