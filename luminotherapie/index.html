@@ -326,6 +326,26 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       /* En-tête page : dégradé landing, sans phrase ni auteur ni barre (21/12/2026) */
       .pagehead{background:var(--bg);border-bottom:none;padding:14px 0 22px}
       .pagehead .lead,.pagehead .meta{display:none}
+    
+      /* Comparatif fonction par fonction (21/12/2026) */
+      .featwrap{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:16px;background:var(--card);-webkit-overflow-scrolling:touch}
+      .featwrap table.feat{min-width:680px;width:100%;border-collapse:collapse;font-size:.93rem}
+      .featwrap table.feat th,.featwrap table.feat td{padding:8px 11px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+      .featwrap table.feat thead th{background:var(--bg2);border-top:none;font-size:.84rem;color:var(--ink)}
+      .featwrap table.feat td.yes{color:#2e7d32;font-weight:650}
+      .featwrap table.feat td.no{color:#b3261e}
+      @media(max-width:820px){
+        .featwrap table.feat{display:table}
+        .featwrap table.feat thead{display:table-header-group}
+        .featwrap table.feat tbody{display:table-row-group}
+        .featwrap table.feat tr{display:table-row;padding:0;border-top:none}
+        .featwrap table.feat th,.featwrap table.feat td{display:table-cell;width:auto;padding:7px 10px;font-size:.9rem;line-height:1.35}
+        .featwrap table.feat td::before{content:none}
+      }
+    
+      /* Gap titre/encadré réduit (21/12/2026) */
+      .pagehead{padding-bottom:6px}
+      main section:first-of-type{padding-top:6px}
     </style>
 </head>
 <body class="has-sticky">
@@ -367,6 +387,21 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       <tr><td><img class="timg" src="/assets/beurer-tl50.svg" alt="Beurer TL 50" width="600" height="600" loading="lazy" decoding="async"><span class="name">Beurer TL 50</span><br><span class="for">Bon rapport qualité-prix</span></td><td data-label="Prix"><span>69,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+TL+50&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer TL 50">Voir le prix&nbsp;›</a></span></td><td data-label="Distance">~15 cm</td><td data-label="Pour qui">Format rond, usage quotidien à la maison</td></tr>
       <tr><td><img class="timg" src="/assets/beurer-tl95.svg" alt="Beurer TL 95" width="600" height="600" loading="lazy" decoding="async"><span class="name">Beurer TL 95</span><br><span class="for">Grand format</span></td><td data-label="Prix"><span>179,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+TL+95&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer TL 95">Voir le prix&nbsp;›</a></span></td><td data-label="Distance">~25 cm</td><td data-label="Pour qui">Grande surface, variateur, minuterie</td></tr>
     </tbody></table></div>
+  <h2>Fonctionnalité par fonctionnalité</h2>
+  <div class="featwrap"><table class="feat">
+  <caption style="text-align:left;padding:10px 12px 2px;font-weight:700">Comparatif des lampes de luminothérapie, fonction par fonction</caption>
+  <thead><tr><th scope="col"></th><th scope="col">Lumie<br>Vitamin L</th><th scope="col">Beurer<br>TL 30</th><th scope="col">Beurer<br>TL 50</th><th scope="col">Beurer<br>TL 95</th></tr></thead>
+  <tbody>
+  <tr><th scope="row">Prix</th><td>129&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Lumie+Vitamin+L&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Lumie Vitamin L">Voir le prix ›</a></td><td>44,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+TL+30&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer TL 30">Voir le prix ›</a></td><td>69,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+TL+50&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer TL 50">Voir le prix ›</a></td><td>179,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+TL+95&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer TL 95">Voir le prix ›</a></td></tr>
+  <tr><th scope="row">10 000 lux à</th><td class="yes">✓ 20 cm</td><td class="no">~10 cm</td><td>~15 cm</td><td class="yes">✓ ~25 cm</td></tr>
+  <tr><th scope="row">Format</th><td>Portrait ou paysage</td><td>Tablette compacte, support inclinable</td><td>Rond</td><td>Grande surface</td></tr>
+  <tr><th scope="row">Variateur</th><td>—</td><td>—</td><td>—</td><td class="yes">✓</td></tr>
+  <tr><th scope="row">Minuterie</th><td>—</td><td>—</td><td>—</td><td class="yes">✓</td></tr>
+  <tr><th scope="row">Usage bureau / voyage</th><td class="yes">✓ bureau, petit-déjeuner, en lisant</td><td class="yes">✓ petits bureaux, déplacements, voyage</td><td>Usage quotidien à la maison</td><td>—</td></tr>
+  <tr><th scope="row">Garantie</th><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+  </tbody></table></div>
+  <p class="note">Le critère qui décide, c'est la distance des 10 000 lux : plus elle est grande, plus la séance est confortable. « — » = non précisé dans les fiches consultées.</p>
+
   <p class="note">Distances annoncées par les fabricants (Beurer, Lumie) ; vérifiez la notice du modèle.</p>
 
   <h2>Le critère n°1 : la distance, pas les lux</h2>

@@ -326,6 +326,26 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       /* En-tête page : dégradé landing, sans phrase ni auteur ni barre (21/12/2026) */
       .pagehead{background:var(--bg);border-bottom:none;padding:14px 0 22px}
       .pagehead .lead,.pagehead .meta{display:none}
+    
+      /* Comparatif fonction par fonction (21/12/2026) */
+      .featwrap{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:16px;background:var(--card);-webkit-overflow-scrolling:touch}
+      .featwrap table.feat{min-width:680px;width:100%;border-collapse:collapse;font-size:.93rem}
+      .featwrap table.feat th,.featwrap table.feat td{padding:8px 11px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+      .featwrap table.feat thead th{background:var(--bg2);border-top:none;font-size:.84rem;color:var(--ink)}
+      .featwrap table.feat td.yes{color:#2e7d32;font-weight:650}
+      .featwrap table.feat td.no{color:#b3261e}
+      @media(max-width:820px){
+        .featwrap table.feat{display:table}
+        .featwrap table.feat thead{display:table-header-group}
+        .featwrap table.feat tbody{display:table-row-group}
+        .featwrap table.feat tr{display:table-row;padding:0;border-top:none}
+        .featwrap table.feat th,.featwrap table.feat td{display:table-cell;width:auto;padding:7px 10px;font-size:.9rem;line-height:1.35}
+        .featwrap table.feat td::before{content:none}
+      }
+    
+      /* Gap titre/encadré réduit (21/12/2026) */
+      .pagehead{padding-bottom:6px}
+      main section:first-of-type{padding-top:6px}
     </style>
 </head>
 <body class="has-sticky">
@@ -367,6 +387,22 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
       <tr><td><img class="timg" src="/assets/hero-aube.svg" alt="Lumie Sunrise Alarm" width="600" height="600" loading="lazy" decoding="async"><span class="name">Lumie Sunrise Alarm</span><br><span class="for">Par la lumière</span></td><td data-label="Prix"><span>59,95&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Lumie+Sunrise+Alarm&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Lumie Sunrise Alarm">Voir le prix&nbsp;›</a></span></td><td data-label="Type">Simulateur d'aube</td><td data-label="Point fort">Aube de 30 min, réveil en douceur</td></tr>
       <tr><td><img class="timg" src="/assets/beurer-wl50.svg" alt="Beurer WL 50" width="600" height="600" loading="lazy" decoding="async"><span class="name">Beurer WL 50</span><br><span class="for">Le plus équipé</span></td><td data-label="Prix"><span>75,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+WL+50&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer WL 50">Voir le prix&nbsp;›</a></span></td><td data-label="Type">Simulateur d'aube</td><td data-label="Point fort">Radio FM, Bluetooth, 2 alarmes</td></tr>
     </tbody></table></div>
+  <h2>Fonctionnalité par fonctionnalité</h2>
+  <div class="featwrap"><table class="feat">
+  <caption style="text-align:left;padding:10px 12px 2px;font-weight:700">Comparatif des réveils sans téléphone, fonction par fonction</caption>
+  <thead><tr><th scope="col"></th><th scope="col">Lexon<br>Flip Classic</th><th scope="col">Braun<br>Classic BC02</th><th scope="col">Lumie<br>Sunrise Alarm</th><th scope="col">Beurer<br>WL 50</th></tr></thead>
+  <tbody>
+  <tr><th scope="row">Prix</th><td>39,90&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Lexon+Flip+Classic&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Lexon Flip Classic">Voir le prix ›</a></td><td>21 à 35&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Braun+Classic+BC02&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Braun Classic BC02">Voir le prix ›</a></td><td>59,95&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Lumie+Sunrise+Alarm&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Lumie Sunrise Alarm">Voir le prix ›</a></td><td>75,99&nbsp;€<br><a class="tlink buy" href="https://www.amazon.fr/s?k=Beurer+WL+50&tag=reveilnatur03-21" target="_blank" rel="sponsored nofollow noopener" data-product="Beurer WL 50">Voir le prix ›</a></td></tr>
+  <tr><th scope="row">Type</th><td>Numérique réversible</td><td>Analogique silencieux</td><td>Simulateur d'aube</td><td>Simulateur d'aube</td></tr>
+  <tr><th scope="row">Lumière d'aube</th><td class="no">✗</td><td class="no">✗ zéro lumière</td><td class="yes">✓ aube 30 min</td><td class="yes">✓</td></tr>
+  <tr><th scope="row">Sons / alarme</th><td>Retournement ON/OFF</td><td>Alarme crescendo</td><td>Réveil en douceur</td><td class="yes">✓ radio FM, Bluetooth</td></tr>
+  <tr><th scope="row">Écran la nuit</th><td class="yes">✓ s'éteint au toucher</td><td class="yes">✓ aucune lumière</td><td>—</td><td>—</td></tr>
+  <tr><th scope="row">Silence</th><td>—</td><td class="yes">✓ zéro tic-tac, trotteuse fluide</td><td>—</td><td>—</td></tr>
+  <tr><th scope="row">Double alarme</th><td>—</td><td>—</td><td>—</td><td class="yes">✓ 2 alarmes</td></tr>
+  <tr><th scope="row">Garantie</th><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+  </tbody></table></div>
+  <p class="note">Quatre camps : le geste détox, le silence total, la lumière douce, ou le plus équipé. « — » = non précisé dans les fiches consultées.</p>
+
   
 
   <h2>Pourquoi sortir le téléphone de la chambre</h2>
