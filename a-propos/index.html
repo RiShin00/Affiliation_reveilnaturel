@@ -288,6 +288,12 @@ body.has-sticky{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),v
         .pagehead h1, .pagehead .lead, .pagehead .meta, .pagehead .kicker, .pagehead .crumbs { margin-left: auto; margin-right: auto; text-align: center; }
         .pagehead .lead { max-width: 880px; }
       }
+    
+      /* Texte jusqu'au bout de la colonne, justifié, aucun vide à droite (21/12/2026) */
+      @media (min-width: 1020px) {
+        main p, main li, main h2, main h3, .verdict p, .defbox p, .article p, .article li, .faq p, .note p, .sub { max-width: none; }
+        .hero .lead { max-width: 880px; }
+      }
     </style>
 </head>
 <body>
