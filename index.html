@@ -1713,12 +1713,6 @@
         font-size: 1rem;
         font-weight: 700;
       }
-      .score-letter {
-        font-family: "Newsreader", Georgia, serif;
-        font-size: 1.35rem;
-        font-weight: 600;
-        line-height: 1;
-      }
       .score-price {
         display: flex;
         align-items: center;
@@ -1897,9 +1891,6 @@
         }
         .score-num b {
           font-size: 1.95rem;
-        }
-        .score-letter {
-          font-size: 1.22rem;
         }
         .score-price strong {
           font-size: 1.34rem;
@@ -2181,8 +2172,7 @@
             <p class="score-note">
               <b>Limite honnête :</b> chaque marque mesure ses lux différemment,
               Philips 315 sans distance, Beurer 800 à 10 cm, Lumie sans chiffre.
-              Je note donc les réglages et les durées, pas un concours de lux. A
-              dès 85, B dès 75, C dès 65.
+              Je note donc les réglages et les durées, pas un concours de lux.
             </p>
             <div class="score-grid">
               <article class="score-card" data-v="1,1,1,0.8">
@@ -2204,7 +2194,7 @@
                     </h3>
                     <div class="score-num">
                       <b><span class="sv">96</span><small>/100</small></b
-                      ><span class="score-letter">A</span>
+                      >
                     </div>
                     <p class="score-price">
                       <strong>219,99&nbsp;€</strong
@@ -2276,7 +2266,7 @@
                     <h3 title="Beurer WL 50">Beurer WL 50</h3>
                     <div class="score-num">
                       <b><span class="sv">95</span><small>/100</small></b
-                      ><span class="score-letter">A</span>
+                      >
                     </div>
                     <p class="score-price">
                       <strong>75,99&nbsp;€</strong
@@ -2348,7 +2338,7 @@
                     <h3 title="Lumie Bodyclock Glow 150">Lumie Glow 150</h3>
                     <div class="score-num">
                       <b><span class="sv">85</span><small>/100</small></b
-                      ><span class="score-letter">A</span>
+                      >
                     </div>
                     <p class="score-price">
                       <strong>139&nbsp;€</strong
@@ -2417,7 +2407,7 @@
                     <h3 title="Lumie Sunrise Alarm">Lumie Sunrise</h3>
                     <div class="score-num">
                       <b><span class="sv">83</span><small>/100</small></b
-                      ><span class="score-letter">B</span>
+                      >
                     </div>
                     <p class="score-price">
                       <strong>59,95&nbsp;€</strong
@@ -2885,11 +2875,8 @@
         update();
       })();
 
-      // Comparatif noté : profils qui recalculent scores, lettres et classement
+      // Comparatif noté : profils qui recalculent scores et classement
       (function () {
-        function letter(s) {
-          return s >= 85 ? "A" : s >= 75 ? "B" : s >= 65 ? "C" : "D";
-        }
         document.querySelectorAll("[data-score-root]").forEach(function (root) {
           var btns = root.querySelectorAll(".score-profiles button");
           var grid = root.querySelector(".score-grid");
@@ -2912,7 +2899,6 @@
                   }, 0),
                 );
                 c.querySelector(".sv").textContent = s;
-                c.querySelector(".score-letter").textContent = letter(s);
                 c.setAttribute("data-s", s);
               });
               cards
